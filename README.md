@@ -1,3 +1,7 @@
+<p align="right">
+  <strong>简体中文</strong> · <a href="./README.en.md">English</a> · <a href="./llms.txt">llms.txt (For Agents)</a> · <a href="https://bigq749.github.io/#typhoon-relief">官网展示</a>
+</p>
+
 <p align="center">
   <img src="./assets/readme/hero.gif" width="100%" alt="台风救援互助：发布附近 SOS，并提供台风前后的防灾知识。">
 </p>
